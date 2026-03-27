@@ -1,0 +1,28 @@
+
+# Virtual environment
+venv/
+.env
+ 
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+ 
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+ 
+# Pytest
+.pytest_cache/
+ 
+# Mac system files
+.DS_Store
+ 
+# IDE
+.vscode/
+.idea/
+ 
+# Logs
+*.log
+ 
